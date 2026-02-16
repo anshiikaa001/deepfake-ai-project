@@ -1,4 +1,4 @@
-\# DeepFake Detection AI Project
+**DeepFake Detection AI Project**
 
 
 
@@ -6,35 +6,35 @@ This project is an DeepFake image detection system built using Artificial Intell
 
 
 
-\## Features
+**Features**
 
 
 
-\* Upload image detection
+ Upload image detection
 
-\* AI prediction system
+ AI prediction system
 
-\* Web interface using Gradio
+ Web interface using Gradio
 
-\* Real-time results
-
-
-
-\## Technologies Used
+ Real-time results
 
 
 
-\* Python
-
-\* PyTorch
-
-\* Gradio
-
-\* Computer Vision
+ **Technologies Used**
 
 
 
-\## How to Run the Project
+ Python
+
+ PyTorch
+
+ Gradio
+
+ Computer Vision
+
+
+
+ **How to Run the Project**
 
 
 
@@ -58,23 +58,21 @@ https://e0a4115ff8e42987b4.gradio.live/
 
 
 
-\## Future Improvements
+**Future Improvements**
 
 
 
-\* Video DeepFake detection
+ Video DeepFake detection
 
-\* Webcam live detection
+ Webcam live detection
 
-\* Accuracy improvements
+ Accuracy improvements
 
 
 
-\## Author
+ Author
 
 
 
 Anshika Tiwari
-
-
 
